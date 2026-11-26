@@ -71,5 +71,8 @@ defaultContentLanguage = 'en'
     [[languages.en.params.author.links]]
 		youtube = "https://youtube.com/@lonfas"
 
+    [[languages.en.params.author.links]]
+		bluesky = "https://bsky.app/profile/lonfas.org"
+
 #     [[languages.en.params.author.links]]
 #         vk = "https://vk.com/lonfas"
